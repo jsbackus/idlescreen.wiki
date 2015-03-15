@@ -7,4 +7,4 @@ AcidRain creates a torrent of multicolored rain that pours from the top of your 
 
 ---
 
-[Return](http://code.google.com/p/idlescreen/wiki/IdleScreen) to the main Wiki page.
+[Return](Home.md) to the main Wiki page.

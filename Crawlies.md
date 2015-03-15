@@ -7,4 +7,6 @@ Crawlies is kind of a combination of a remake of Wiggly Worms available on Solar
 
 ---
 
-[Return](http://code.google.com/p/idlescreen/wiki/IdleScreen) to the main Wiki page.
+[Return](Home.md) to the main Wiki page.
+
+
