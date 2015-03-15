@@ -1,4 +1,4 @@
-http://sites.google.com/site/idlescreenproject/_/rsrc/1230131872592/the-screen-savers/classic_rgb_01_thmb.JPG
+![](http://sites.google.com/site/idlescreenproject/_/rsrc/1230131872592/the-screen-savers/classic_rgb_01_thmb.JPG)
 
 # Introduction #
 

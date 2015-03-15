@@ -1,4 +1,4 @@
-http://sites.google.com/site/idlescreenproject/_/rsrc/1231182299308/the-screen-savers/crawlies_mono_gradient_2_thumbnail.JPG
+![](http://sites.google.com/site/idlescreenproject/_/rsrc/1231182299308/the-screen-savers/crawlies_mono_gradient_2_thumbnail.JPG)
 
 # Introduction #
 

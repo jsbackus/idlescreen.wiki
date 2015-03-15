@@ -1,4 +1,4 @@
-http://sites.google.com/site/idlescreenproject/_/rsrc/1231183746827/the-screen-savers/acidrain_tuscan_gradient_1_thumb.JPG
+![](http://sites.google.com/site/idlescreenproject/_/rsrc/1231183746827/the-screen-savers/acidrain_tuscan_gradient_1_thumb.JPG)
 
 # Introduction #
 
