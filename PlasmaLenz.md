@@ -7,4 +7,4 @@ PlasmaLenz generates a [plasma fractal](http://en.wikipedia.org/wiki/Plasma_effe
 
 ---
 
-[Return](http://code.google.com/p/idlescreen/wiki/IdleScreen) to the main Wiki page.
+[Return](Home.md) to the main Wiki page.
