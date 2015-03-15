@@ -7,4 +7,4 @@ AcidRain creates a torrent of multicolored rain that pours from the top of your 
 
 ---
 
-[Return](Home.md) to the main Wiki page.
+[Return](Home) to the main Wiki page.

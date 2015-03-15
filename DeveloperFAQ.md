@@ -1,7 +1,7 @@
 # Questions: #
 
-  * [Why use Qt instead of MSFC or GTK+?](DeveloperFAQ#Why_use_Qt_instead_of_MSFC_or_GTK.md)
-  * [Why did you release the code under GPLv2 instead of GPLv3 or another OSS-approved license?](DeveloperFAQ#Why_did_you_release_the_code_under_GPLv2_instead_of_GPLv3_or_another_OSSapproved_license.md)
+  * [Why use Qt instead of MSFC or GTK+?](DeveloperFAQ#Why_use_Qt_instead_of_MSFC_or_GTK)
+  * [Why did you release the code under GPLv2 instead of GPLv3 or another OSS-approved license?](DeveloperFAQ#Why_did_you_release_the_code_under_GPLv2_instead_of_GPLv3_or_another_OSSapproved_license)
 
 # Answers: #
 
@@ -15,4 +15,4 @@ Version 2 of the GPL is what I am most familiar with, plus Qt is released under 
 ---
 
 
-[Return](FAQs.md) to the main FAQ page.
+[Return](FAQs) to the main FAQ page.

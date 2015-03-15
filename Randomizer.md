@@ -5,4 +5,4 @@ Randomizer isn't so much an actual screen saver as it is a utility that will ran
 
 ---
 
-[Return](Home.md) to the main Wiki page.
+[Return](Home) to the main Wiki page.
